@@ -12,10 +12,10 @@
 </head>
 <body>
 <h1>Política de Privacidade — Sentinela</h1>
-<p>Última atualização: 26 de novembro de 2026</p>
+<p>Última atualização: 4 de dezembro de 2026</p>
 
 <h2>1. Quem somos</h2>
-<p>O jogo Sentinela é publicado por Lisberto Verdó Evaristo Ribeiro (LVR Games), desenvolvedor independente, responsável (controlador) pelos dados tratados no app.
+<p>O jogo Sentinela é publicado por Lisberto Verdó Evaristo Ribeiro (LVE Games), desenvolvedor independente, responsável (controlador) pelos dados tratados no app.
 Contato para assuntos de privacidade: <a href="mailto:lisberto.jogos@gmail.com">lisberto.jogos@gmail.com</a>.</p>
 
 <h2>2. Dados que o jogo guarda</h2>
@@ -46,8 +46,9 @@ Saiba mais em <a href="https://policies.google.com/technologies/partner-sites">c
 <p>Se você permitir notificações, o jogo pode avisar sobre eventos novos, códigos de presente e versões novas. Esses avisos são entregues pelo Firebase Cloud Messaging, serviço do Google, que cria um identificador aleatório da instalação para entregar a mensagem ao aparelho. Esse identificador não revela quem você é e não é usado para publicidade. Os avisos vão para todos os jogadores ao mesmo tempo: não montamos perfis nem mandamos mensagens individuais.</p>
 <p>Os lembretes (baú da torre cheio, presente do dia, prêmio do evento) são agendados pelo próprio aparelho e não saem dele. Nada toca entre 22 h e 9 h. Você pode desligar cada tipo em <b>Configurações → Notificações</b> ou bloquear todas nas configurações do Android.</p>
 
-<h2>6. Ranking</h2>
+<h2>6. Ranking e Arena</h2>
 <p>Para montar o ranking entre os jogadores, o jogo envia ao Firebase (Cloud Firestore), serviço do Google, por meio do nosso servidor de conferência (item 8), uma linha por jogador com: o nome que você escolher para o ranking (opcional), o nível da personagem, o capítulo mais longe, a quantidade de renascimentos, o total de abates, a versão do jogo e a data do último envio. A linha fica ligada a um identificador aleatório criado pelo Firebase Authentication (login anônimo), que não revela quem você é. Esses dados aparecem para todos os jogadores na tela de Ranking. Não enviamos e-mail, conta Google, ID de publicidade nem outros dados do aparelho. A linha é usada só para o ranking e fica guardada até você apagar o progresso (<b>Configurações → Apagar progresso</b> também apaga a sua linha do ranking). Se você estiver conectado ao Google Play Games, a pontuação e o nome também vão para os placares do Play Games, tratados pelo Google.</p>
+<p><b>Arena.</b> Quando a Arena é liberada no jogo, o jogo envia ao servidor de conferência (item 8) uma "foto" da sua personagem: o nome que você escolheu para o ranking (a Arena pede um nome para entrar), o nível e as estrelas, a força (ataque, vida, velocidade de disparo, crítico e resistências), a skin em uso e as skins que você tem, e o equipamento (arco, habilidades e companheiros). O servidor guarda essa foto no Firebase (Cloud Firestore), ligada ao mesmo identificador anônimo do ranking, junto com os pontos da semana, as lutas do dia e os prêmios da Arena. Outros jogadores lutam contra a sua foto e veem o nome, a skin, a força e os pontos. As lutas em que a sua foto defendeu (o nome de quem atacou e o resultado, só as últimas 20) ficam guardadas para você ver o histórico e pedir revanche, e o placar de cada semana fechada guarda o nome e os pontos dos 25 primeiros. As lutas são automáticas: não há conversa nem contato entre os jogadores. <b>Configurações → Apagar progresso</b> também apaga a sua foto e o seu histórico da Arena; as lutas que você fez contra outros jogadores saem do histórico deles conforme novas lutas entram.</p>
 
 <h2>7. Compras e reembolsos</h2>
 <p>As compras são processadas pelo Google Play. Não recebemos nem guardamos os dados do seu cartão ou de outro meio de pagamento; recebemos apenas a confirmação da compra (o número do pedido e o código da compra) para entregar o item. Para evitar fraude, o jogo envia esses dois dados ao nosso servidor de conferência (item 8), que verifica se a compra foi reembolsada ou cancelada. Uma vez por dia, o servidor consulta no Google Play a lista de compras reembolsadas do jogo e guarda o número do pedido, uma versão embaralhada (hash) do código da compra, a data e o motivo do reembolso, enquanto forem necessários para essa conferência. Se uma compra foi reembolsada, o item correspondente é retirado do jogo. Essa lista não fica ligada ao seu nome nem ao ranking, e nenhum aparelho tem acesso a ela.</p>
@@ -57,19 +58,20 @@ Saiba mais em <a href="https://policies.google.com/technologies/partner-sites">c
 <ul>
   <li><b>a hora certa:</b> ao abrir o jogo, o aparelho pergunta a hora ao servidor, sem enviar nenhum dado do jogador;</li>
   <li><b>a linha do ranking</b> (item 6) e o identificador anônimo do Firebase, para gravá-la;</li>
+  <li><b>a foto da Arena</b> (item 6) e os pedidos de luta, para escolher os adversários, decidir cada luta e contar os pontos;</li>
   <li><b>o número do pedido e o código das compras</b> (item 7), para conferir reembolsos;</li>
   <li><b>o selo do Google (Play Integrity API):</b> uma resposta do Google Play que diz se o app é o original do Google Play e se o aparelho é íntegro. O selo não contém nome, e-mail, conta Google nem ID de publicidade. O servidor o confirma com o Google e usa a resposta só naquele envio. Aparelhos que não passam não entram no ranking.</li>
 </ul>
-<p>Como em qualquer conexão com a internet, o servidor recebe o endereço IP do aparelho; nós não o guardamos nem o usamos para localizar você. O servidor não guarda nada além da linha do ranking (item 6) e da lista de reembolsos (item 7). Esse tratamento se baseia no legítimo interesse em manter o ranking e as compras justos e prevenir fraude (LGPD, art. 7º, IX).</p>
+<p>Como em qualquer conexão com a internet, o servidor recebe o endereço IP do aparelho; nós não o guardamos nem o usamos para localizar você. O servidor não guarda nada além da linha do ranking e dos dados da Arena (item 6) e da lista de reembolsos (item 7). Esse tratamento se baseia no legítimo interesse em manter o ranking e as compras justos e prevenir fraude (LGPD, art. 7º, IX).</p>
 
 <h2>9. Crianças e adolescentes</h2>
-<p>O jogo não é destinado a crianças menores de 13 anos. Para proteger adolescentes (ECA Digital, Lei 15.211/2025): não há caixas de recompensa pagas (nenhum sorteio pode ser pago com dinheiro real), não há anúncios personalizados, não há chat nem contato com outros jogadores e não coletamos dados pessoais no jogo além da cópia do progresso descrita no item 2, dos relatórios técnicos de falha do item 4, do identificador de notificações do item 5, do apelido e do progresso do ranking do item 6, do número do pedido das compras (item 7) e do selo do Google (item 8). Compras exigem a conta Google do aparelho e respeitam os controles parentais do Google Play (Family Link).</p>
+<p>O jogo não é destinado a crianças menores de 13 anos. Para proteger adolescentes (ECA Digital, Lei 15.211/2025): não há caixas de recompensa pagas (nenhum sorteio pode ser pago com dinheiro real), não há anúncios personalizados, não há chat nem contato com outros jogadores e não coletamos dados pessoais no jogo além da cópia do progresso descrita no item 2, dos relatórios técnicos de falha do item 4, do identificador de notificações do item 5, do apelido, do progresso do ranking e da foto da Arena do item 6, do número do pedido das compras (item 7) e do selo do Google (item 8). Compras exigem a conta Google do aparelho e respeitam os controles parentais do Google Play (Family Link).</p>
 
 <h2>10. Seus direitos (LGPD)</h2>
-<p>Você pode pedir informações sobre o tratamento dos seus dados, correção, eliminação e revogação de consentimento pelo contato acima. Para apagar o progresso, use <b>Configurações → Apagar progresso</b>: ele apaga o do aparelho, a cópia da sua conta Google e a sua linha do ranking. Desinstalar o app apaga só o do aparelho.</p>
+<p>Você pode pedir informações sobre o tratamento dos seus dados, correção, eliminação e revogação de consentimento pelo contato acima. Para apagar o progresso, use <b>Configurações → Apagar progresso</b>: ele apaga o do aparelho, a cópia da sua conta Google, a sua linha do ranking e a sua foto da Arena. Desinstalar o app apaga só o do aparelho.</p>
 
 <h2>11. Compartilhamento</h2>
-<p>Não vendemos dados. Os dados citados no item 3 são tratados pelo Google como fornecedor de anúncios, os relatórios do item 4, as notificações do item 5 e o ranking do item 6 pelo Google (Firebase) como prestador desses serviços, e a cópia do progresso do item 2 é guardada pelo Google Play Games na sua conta, de acordo com a política de privacidade do Google. O servidor de conferência do item 8 é hospedado pela Cloudflare, Inc., como prestadora desse serviço; o selo e a lista de reembolsos também passam pelo Google. Esses dados podem ser tratados fora do Brasil, em servidores do Google e da Cloudflare.</p>
+<p>Não vendemos dados. Os dados citados no item 3 são tratados pelo Google como fornecedor de anúncios, os relatórios do item 4, as notificações do item 5 e o ranking e a Arena do item 6 pelo Google (Firebase) como prestador desses serviços, e a cópia do progresso do item 2 é guardada pelo Google Play Games na sua conta, de acordo com a política de privacidade do Google. O servidor de conferência do item 8 é hospedado pela Cloudflare, Inc., como prestadora desse serviço; o selo e a lista de reembolsos também passam pelo Google. Esses dados podem ser tratados fora do Brasil, em servidores do Google e da Cloudflare.</p>
 
 <h2>12. Alterações</h2>
 <p>Se esta política mudar, a nova versão será publicada nesta página com a data atualizada.</p>
