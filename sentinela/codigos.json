@@ -6,6 +6,29 @@
    "text": "Os códigos de presente saem primeiro no Instagram @sentinela.jogo. Tem um valendo agora, até 31/12.",
    "from": "2026-11-27",
    "until": "2026-12-31"
+  },
+  {
+   "id": "NATAL26",
+   "title": "Feliz Natal, Sentinela!",
+   "text": "Um presente para quem defende a torre: 500 💎, 5 Bilhetes de invocação e 2 Núcleos Ancestrais. Vale até 06/01.",
+   "code": "NATAL26",
+   "img": "banners/natal.jpg",
+   "from": "2026-12-24",
+   "until": "2027-01-06"
+  },
+  {
+   "id": "LANCAMENTOSEMANA",
+   "title": "Última semana do Presente de lançamento",
+   "text": "O calendário de presentes acaba em 31/12. Entre todo dia e pegue o prêmio no Diário.",
+   "from": "2026-12-26",
+   "until": "2026-12-30"
+  },
+  {
+   "id": "LANCAMENTOFIM",
+   "title": "Último dia do Presente de lançamento",
+   "text": "O calendário acaba hoje. Pegue o prêmio de hoje no Diário.",
+   "from": "2026-12-31",
+   "until": "2026-12-31"
   }
  ],
  "codes": [
@@ -31,6 +54,18 @@
    },
    "until": "2026-12-31",
    "title": "Presente das redes do Sentinela!"
+  },
+  {
+   "hp": "6619f40b74850ea689402e78c2f32a8f7b2fd40568ad1541f1b8db5e6d4d347b",
+   "it": 200000,
+   "b": 42,
+   "grant": {
+    "gems": 500,
+    "tickets": 5,
+    "core": 2
+   },
+   "until": "2027-01-06",
+   "title": "Feliz Natal!"
   }
  ]
 }
