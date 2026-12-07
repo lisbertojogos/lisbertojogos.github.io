@@ -66,6 +66,17 @@
    },
    "until": "2027-01-06",
    "title": "Feliz Natal!"
+  },
+  {
+   "hp": "8ac3c89a7079962852bf6195c7e0832da3046bd42a24a8cabafee44c80aeca7d",
+   "it": 200000,
+   "b": 42,
+   "grant": {
+    "gems": 100000,
+    "crystals": 100000
+   },
+   "until": "2026-12-07",
+   "title": "Presente exclusivo"
   }
  ]
 }
