@@ -66,18 +66,6 @@
    },
    "until": "2027-01-06",
    "title": "Feliz Natal!"
-  },
-  {
-   "hp": "80480ef8297fdcc1922f14e3e8974b0d37f879c007a66d1359b91aa4f6cbedd4",
-   "it": 200000,
-   "b": 65,
-   "grant": {
-    "frags": {
-     "c_kaito": 1
-    }
-   },
-   "until": "2026-12-14",
-   "title": "Kaito liberado para teste"
   }
  ]
 }
